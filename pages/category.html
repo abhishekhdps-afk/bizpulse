@@ -3,170 +3,232 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Browse all categories — BizPulse Business Magazine">
-  <title>Browse Categories | BizPulse</title>
+  <meta name="description" content="Browse all business articles by category — Business, AI, Startups, Finance, Innovation, Leadership on BizPulse.">
+  <meta name="keywords" content="business articles, AI news, startup stories, finance news, leadership, innovation">
+  <meta name="robots" content="index, follow">
+  <title>Browse Categories | BizPulse — Global Business Intelligence</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="canonical" href="https://yourusername.github.io/bizpulse/pages/category.html">
 </head>
 <body>
 
 <div id="header-wrap"></div>
 
-<!-- PAGE HEADER -->
-<div style="background:var(--black);color:#fff;padding:56px 24px 40px;">
-  <div style="max-width:1280px;margin:auto;">
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <div class="breadcrumb-inner">
+    <a href="../index.html">Home</a>
+    <span class="sep">›</span>
+    <span>Categories</span>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="cat-hero">
+  <div class="cat-hero-inner">
     <p style="font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;">Browse by Topic</p>
-    <h1 style="font-family:var(--serif);font-size:clamp(32px,5vw,60px);font-weight:900;">All Categories</h1>
+    <h1>All Categories</h1>
+    <p>Explore over 1,200 articles across Business, AI, Startups, Finance, Innovation, and Leadership.</p>
   </div>
 </div>
 
-<!-- CATEGORY PILLS -->
-<div class="cats-bar" style="position:sticky;top:68px;z-index:100;">
+<!-- CATEGORY NAV BAR -->
+<nav class="cats-bar" aria-label="Category filter" style="position:sticky;top:68px;z-index:100;">
   <div class="cats-inner">
-    <a href="#all" class="active" onclick="filterCat(event,'all')">All</a>
-    <a href="#business" onclick="filterCat(event,'business')">Business</a>
-    <a href="#ai" onclick="filterCat(event,'ai')">AI & Tech</a>
-    <a href="#startups" onclick="filterCat(event,'startups')">Startups</a>
-    <a href="#finance" onclick="filterCat(event,'finance')">Finance</a>
-    <a href="#innovation" onclick="filterCat(event,'innovation')">Innovation</a>
-    <a href="#leadership" onclick="filterCat(event,'leadership')">Leadership</a>
-    <a href="#global" onclick="filterCat(event,'global')">Global</a>
+    <a href="#" class="active" onclick="filterCat(event,'all')">All</a>
+    <a href="#" onclick="filterCat(event,'business')">Business</a>
+    <a href="#" onclick="filterCat(event,'ai')">AI & Tech</a>
+    <a href="#" onclick="filterCat(event,'startups')">Startups</a>
+    <a href="#" onclick="filterCat(event,'finance')">Finance</a>
+    <a href="#" onclick="filterCat(event,'innovation')">Innovation</a>
+    <a href="#" onclick="filterCat(event,'leadership')">Leadership</a>
+    <a href="#" onclick="filterCat(event,'global')">Global</a>
   </div>
-</div>
+</nav>
 
-<!-- CATEGORY CARDS -->
+<!-- TOPIC TAGS -->
+<section style="background:var(--cream);padding:20px 24px;border-bottom:1px solid var(--light);">
+  <div style="max-width:1280px;margin:auto;">
+    <div class="tag-list">
+      <span class="tag active" data-filter="all">All Topics</span>
+      <span class="tag" data-filter="ai">Artificial Intelligence</span>
+      <span class="tag" data-filter="startups">Startups</span>
+      <span class="tag" data-filter="finance">Finance</span>
+      <span class="tag" data-filter="leadership">Leadership</span>
+      <span class="tag" data-filter="innovation">Innovation</span>
+      <span class="tag" data-filter="business">Business Strategy</span>
+      <span class="tag" data-filter="global">Global Markets</span>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES GRID -->
 <section class="section">
   <div class="section-inner">
+    <div id="cat-grid" class="grid-3">
 
-    <!-- Category Showcase -->
-    <div class="grid-3" style="margin-bottom:64px" id="cat-grid">
-
-      <div class="card" data-cat="ai">
-        <a href="article-ai.html"><div class="card-img" style="background:linear-gradient(135deg,#c8392b,#7b1a1a)">⚡<div class="overlay-label">AI & Tech</div></div></a>
-        <span class="cat-tag">AI & Tech</span>
-        <a href="article-ai.html"><h3>How Generative AI Is Redefining Competitive Advantage</h3></a>
-        <p>Companies embedding AI into core workflows are seeing 3x productivity gains. Here's the playbook.</p>
-        <div class="card-meta"><span>Shreya Rao</span><span class="dot">·</span><span>May 28</span><span class="dot">·</span><span>12 min</span></div>
+      <div class="card-wrap" data-cat="ai" style="display:block">
+        <article class="card">
+          <a href="article-ai.html"><div class="card-img" style="background:linear-gradient(135deg,#c8392b,#7b1a1a)">⚡<div class="overlay-label">AI & Tech</div></div></a>
+          <span class="cat-tag">AI & Tech</span>
+          <a href="article-ai.html"><h3>How Generative AI Is Redefining Competitive Advantage</h3></a>
+          <p>Companies embedding AI into core workflows are seeing 3x productivity gains. Here's the playbook every executive needs.</p>
+          <div class="card-meta"><span>Shreya Rao</span><span class="dot">·</span><span>May 28</span><span class="dot">·</span><span>12 min</span></div>
+          <div class="tag-list"><span class="tag">AI</span><span class="tag">Enterprise</span><span class="tag">Productivity</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="startups">
-        <a href="article-startup.html"><div class="card-img" style="background:linear-gradient(135deg,#2d6a4f,#1b4332)">🚀<div class="overlay-label">Startups</div></div></a>
-        <span class="cat-tag">Startups</span>
-        <a href="article-startup.html"><h3>India's Next Unicorn Wave: ₹500 Cr Bets on Deep Tech</h3></a>
-        <p>From synthetic biology to satellite tech, a new generation of founders is drawing serious capital.</p>
-        <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 27</span><span class="dot">·</span><span>10 min</span></div>
+      <div class="card-wrap" data-cat="startups" style="display:block">
+        <article class="card">
+          <a href="article-startup.html"><div class="card-img" style="background:linear-gradient(135deg,#2d6a4f,#1b4332)">🚀<div class="overlay-label">Startups</div></div></a>
+          <span class="cat-tag">Startups</span>
+          <a href="article-startup.html"><h3>India's Next Unicorn Wave: ₹500 Cr Bets on Deep Tech</h3></a>
+          <p>From synthetic biology to satellite tech, a new class of founders is drawing serious capital from global investors.</p>
+          <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 27</span><span class="dot">·</span><span>10 min</span></div>
+          <div class="tag-list"><span class="tag">India</span><span class="tag">Deep Tech</span><span class="tag">VC</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="finance">
-        <a href="article-finance.html"><div class="card-img" style="background:linear-gradient(135deg,#1a5276,#0d3349)">📈<div class="overlay-label">Finance</div></div></a>
-        <span class="cat-tag">Finance</span>
-        <a href="article-finance.html"><h3>Global Markets 2025: Navigating the Rate Uncertainty Maze</h3></a>
-        <p>Central banks are signalling caution. What this means for your portfolio and next funding round.</p>
-        <div class="card-meta"><span>Priya Nair</span><span class="dot">·</span><span>May 26</span><span class="dot">·</span><span>9 min</span></div>
+      <div class="card-wrap" data-cat="finance" style="display:block">
+        <article class="card">
+          <a href="article-finance.html"><div class="card-img" style="background:linear-gradient(135deg,#1a5276,#0d3349)">📈<div class="overlay-label">Finance</div></div></a>
+          <span class="cat-tag">Finance</span>
+          <a href="article-finance.html"><h3>Global Markets 2025: Navigating the Rate Uncertainty Maze</h3></a>
+          <p>Central banks are signalling prolonged caution. What this means for your portfolio and next funding round.</p>
+          <div class="card-meta"><span>Priya Nair</span><span class="dot">·</span><span>May 26</span><span class="dot">·</span><span>9 min</span></div>
+          <div class="tag-list"><span class="tag">Markets</span><span class="tag">Interest Rates</span><span class="tag">RBI</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="leadership">
-        <a href="article-leadership.html"><div class="card-img" style="background:linear-gradient(135deg,#7d3c98,#4a235a)">🏆<div class="overlay-label">Leadership</div></div></a>
-        <span class="cat-tag">Leadership</span>
-        <a href="article-leadership.html"><h3>The CEO Playbook: Building Resilient Teams in Turbulent Times</h3></a>
-        <p>Exclusive interviews with Fortune 500 leaders reveal the strategies that actually work.</p>
-        <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 25</span><span class="dot">·</span><span>11 min</span></div>
+      <div class="card-wrap" data-cat="leadership" style="display:block">
+        <article class="card">
+          <a href="article-leadership.html"><div class="card-img" style="background:linear-gradient(135deg,#7d3c98,#4a235a)">🏆<div class="overlay-label">Leadership</div></div></a>
+          <span class="cat-tag">Leadership</span>
+          <a href="article-leadership.html"><h3>The CEO Playbook: Building Resilient Teams in Turbulent Times</h3></a>
+          <p>Exclusive interviews with Fortune 500 leaders reveal the strategies that separate enduring companies from those that crumble.</p>
+          <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 25</span><span class="dot">·</span><span>11 min</span></div>
+          <div class="tag-list"><span class="tag">CEO</span><span class="tag">Culture</span><span class="tag">Teams</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="innovation">
-        <a href="article-innovation.html"><div class="card-img" style="background:linear-gradient(135deg,#b7950b,#7d6608)">💡<div class="overlay-label">Innovation</div></div></a>
-        <span class="cat-tag">Innovation</span>
-        <a href="article-innovation.html"><h3>Sustainable Business: How Green Innovation Drives Profit</h3></a>
-        <p>ESG early movers are generating real, measurable returns. Here's the data.</p>
-        <div class="card-meta"><span>Aisha Patel</span><span class="dot">·</span><span>May 24</span><span class="dot">·</span><span>10 min</span></div>
+      <div class="card-wrap" data-cat="innovation" style="display:block">
+        <article class="card">
+          <a href="article-innovation.html"><div class="card-img" style="background:linear-gradient(135deg,#b7950b,#7d6608)">💡<div class="overlay-label">Innovation</div></div></a>
+          <span class="cat-tag">Innovation</span>
+          <a href="article-innovation.html"><h3>Sustainable Business: How Green Innovation Drives Profit</h3></a>
+          <p>ESG early movers are generating real, measurable returns. Here's the data and the business models winning.</p>
+          <div class="card-meta"><span>Aisha Patel</span><span class="dot">·</span><span>May 24</span><span class="dot">·</span><span>10 min</span></div>
+          <div class="tag-list"><span class="tag">ESG</span><span class="tag">Green Tech</span><span class="tag">Profit</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="business">
-        <div class="card-img" style="background:linear-gradient(135deg,#1a3a5c,#0d2137)">🌐<div class="overlay-label">Business</div></div>
-        <span class="cat-tag">Business</span>
-        <h3>Why 73% of Fortune 500 CEOs Are Restructuring Their Organizations</h3>
-        <p>The post-pandemic reset is accelerating. Cost pressure, AI disruption, and talent wars are forcing a rethink.</p>
-        <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 23</span><span class="dot">·</span><span>8 min</span></div>
+      <div class="card-wrap" data-cat="business" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#1a3a5c,#0d2137)">🌐<div class="overlay-label">Business</div></div>
+          <span class="cat-tag">Business</span>
+          <h3>Why 73% of Fortune 500 CEOs Are Restructuring Their Organizations</h3>
+          <p>Cost pressure, AI disruption, and talent wars are forcing a fundamental rethink of the corporate structure.</p>
+          <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 23</span><span class="dot">·</span><span>8 min</span></div>
+          <div class="tag-list"><span class="tag">Strategy</span><span class="tag">Fortune 500</span><span class="tag">Restructuring</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="ai">
-        <div class="card-img" style="background:linear-gradient(135deg,#c8392b,#600)">🤖<div class="overlay-label">AI & Tech</div></div>
-        <span class="cat-tag">AI & Tech</span>
-        <h3>5 AI Tools Every Entrepreneur Needs in 2025</h3>
-        <p>From automating operations to generating deep customer insights, these tools are changing the game.</p>
-        <div class="card-meta"><span>Shreya Rao</span><span class="dot">·</span><span>May 22</span><span class="dot">·</span><span>6 min</span></div>
+      <div class="card-wrap" data-cat="ai" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#c8392b,#600)">🤖<div class="overlay-label">AI & Tech</div></div>
+          <span class="cat-tag">AI & Tech</span>
+          <h3>5 AI Tools Every Entrepreneur Needs in 2025</h3>
+          <p>From automating operations to generating deep customer insights, these tools are changing the game.</p>
+          <div class="card-meta"><span>Shreya Rao</span><span class="dot">·</span><span>May 22</span><span class="dot">·</span><span>6 min</span></div>
+          <div class="tag-list"><span class="tag">Tools</span><span class="tag">Entrepreneur</span><span class="tag">Automation</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="finance">
-        <div class="card-img" style="background:linear-gradient(135deg,#1a5276,#0a2030)">💰<div class="overlay-label">Finance</div></div>
-        <span class="cat-tag">Finance</span>
-        <h3>SIP vs Lumpsum: What 20 Years of Data Tells Us</h3>
-        <p>We analysed two decades of market cycles to give you a definitive, data-backed answer.</p>
-        <div class="card-meta"><span>Priya Nair</span><span class="dot">·</span><span>May 20</span><span class="dot">·</span><span>7 min</span></div>
+      <div class="card-wrap" data-cat="finance" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#1a5276,#0a2030)">💰<div class="overlay-label">Finance</div></div>
+          <span class="cat-tag">Finance</span>
+          <h3>SIP vs Lumpsum: What 20 Years of Data Tells Us</h3>
+          <p>We analysed two decades of market cycles to give you a definitive, data-backed answer for Indian investors.</p>
+          <div class="card-meta"><span>Priya Nair</span><span class="dot">·</span><span>May 20</span><span class="dot">·</span><span>7 min</span></div>
+          <div class="tag-list"><span class="tag">SIP</span><span class="tag">Mutual Funds</span><span class="tag">India</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="global">
-        <div class="card-img" style="background:linear-gradient(135deg,#2e4057,#1a2535)">🌍<div class="overlay-label">Global</div></div>
-        <span class="cat-tag">Global</span>
-        <h3>The New Silk Road: How Trade Routes Are Being Redrawn in 2025</h3>
-        <p>Geopolitical shifts are creating new winners and losers in global trade. A map of where the money is moving.</p>
-        <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 19</span><span class="dot">·</span><span>9 min</span></div>
+      <div class="card-wrap" data-cat="global" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#2e4057,#1a2535)">🌍<div class="overlay-label">Global</div></div>
+          <span class="cat-tag">Global</span>
+          <h3>The New Silk Road: How Trade Routes Are Being Redrawn in 2025</h3>
+          <p>Geopolitical shifts are creating new winners and losers in global trade. A map of where the money is moving.</p>
+          <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 19</span><span class="dot">·</span><span>9 min</span></div>
+          <div class="tag-list"><span class="tag">Trade</span><span class="tag">Geopolitics</span><span class="tag">Global</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="startups">
-        <div class="card-img" style="background:linear-gradient(135deg,#2d6a4f,#0e2b1e)">💼<div class="overlay-label">Startups</div></div>
-        <span class="cat-tag">Startups</span>
-        <h3>Bootstrapped to $10M: The New Playbook for Solo Founders</h3>
-        <p>Profitability-first strategies are making a major comeback as VC funding remains selective in 2025.</p>
-        <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 18</span><span class="dot">·</span><span>8 min</span></div>
+      <div class="card-wrap" data-cat="startups" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#2d6a4f,#0e2b1e)">💼<div class="overlay-label">Startups</div></div>
+          <span class="cat-tag">Startups</span>
+          <h3>Bootstrapped to $10M: The New Playbook for Solo Founders</h3>
+          <p>Profitability-first strategies are making a major comeback as VC funding remains selective in 2025.</p>
+          <div class="card-meta"><span>Arjun Mehta</span><span class="dot">·</span><span>May 18</span><span class="dot">·</span><span>8 min</span></div>
+          <div class="tag-list"><span class="tag">Bootstrapped</span><span class="tag">Founder</span><span class="tag">Growth</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="leadership">
-        <div class="card-img" style="background:linear-gradient(135deg,#7d3c98,#3a1459)">🎯<div class="overlay-label">Leadership</div></div>
-        <span class="cat-tag">Leadership</span>
-        <h3>The Feedback Loop: Why the Best Leaders Actively Seek Criticism</h3>
-        <p>Leaders who build feedback-rich cultures consistently outperform those who don't. Here's how they do it.</p>
-        <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 16</span><span class="dot">·</span><span>7 min</span></div>
+      <div class="card-wrap" data-cat="leadership" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#7d3c98,#3a1459)">🎯<div class="overlay-label">Leadership</div></div>
+          <span class="cat-tag">Leadership</span>
+          <h3>The Feedback Loop: Why Best Leaders Actively Seek Criticism</h3>
+          <p>Leaders who build feedback-rich cultures consistently outperform those who don't. Here's how they do it.</p>
+          <div class="card-meta"><span>Marcus Chen</span><span class="dot">·</span><span>May 16</span><span class="dot">·</span><span>7 min</span></div>
+          <div class="tag-list"><span class="tag">Feedback</span><span class="tag">Culture</span><span class="tag">Management</span></div>
+        </article>
       </div>
 
-      <div class="card" data-cat="innovation">
-        <div class="card-img" style="background:linear-gradient(135deg,#b7950b,#5a4a00)">⚙️<div class="overlay-label">Innovation</div></div>
-        <span class="cat-tag">Innovation</span>
-        <h3>Manufacturing's Quiet Revolution: How Industry 4.0 Is Finally Delivering</h3>
-        <p>After years of hype, smart factories are generating measurable efficiency gains across Asia and Europe.</p>
-        <div class="card-meta"><span>Aisha Patel</span><span class="dot">·</span><span>May 14</span><span class="dot">·</span><span>9 min</span></div>
+      <div class="card-wrap" data-cat="innovation" style="display:block">
+        <article class="card">
+          <div class="card-img" style="background:linear-gradient(135deg,#b7950b,#5a4a00)">⚙️<div class="overlay-label">Innovation</div></div>
+          <span class="cat-tag">Innovation</span>
+          <h3>Manufacturing's Quiet Revolution: How Industry 4.0 Is Finally Delivering</h3>
+          <p>After years of hype, smart factories are generating measurable efficiency gains across Asia and Europe.</p>
+          <div class="card-meta"><span>Aisha Patel</span><span class="dot">·</span><span>May 14</span><span class="dot">·</span><span>9 min</span></div>
+          <div class="tag-list"><span class="tag">Industry 4.0</span><span class="tag">Manufacturing</span><span class="tag">Efficiency</span></div>
+        </article>
       </div>
 
-    </div>
+    </div><!-- /cat-grid -->
 
-    <div style="text-align:center">
-      <button class="btn btn-outline" onclick="alert('Load more coming soon — connect a CMS to enable pagination.')">Load More Articles</button>
+    <div style="text-align:center;margin-top:48px">
+      <button class="btn btn-outline" onclick="alert('Connect a CMS to enable full pagination.')">Load More Articles ↓</button>
     </div>
   </div>
 </section>
 
 <section class="newsletter-section">
-  <h2>Stay Ahead of the Curve</h2>
-  <p>Join 500,000+ business leaders who get the BizPulse weekly intelligence briefing — free.</p>
+  <h2>Never Miss a Story</h2>
+  <p>Join 500,000+ business leaders. Get the BizPulse weekly briefing — free.</p>
   <form class="nl-form" id="nl-form" novalidate>
     <input type="email" placeholder="Your business email" required>
     <button type="submit">Subscribe Free</button>
   </form>
-  <div class="success-msg" id="nl-success">🎉 Welcome! Your first briefing arrives Monday.</div>
+  <div class="success-msg" id="nl-success">🎉 Welcome! First briefing arrives Monday.</div>
 </section>
 
 <div id="footer-wrap"></div>
 <script src="../js/components.js"></script>
 <script src="../js/main.js"></script>
 <script>
-function filterCat(e, cat) {
-  e.preventDefault();
-  document.querySelectorAll('.cats-inner a').forEach(a => a.classList.remove('active'));
-  e.target.classList.add('active');
-  document.querySelectorAll('#cat-grid .card').forEach(card => {
-    const c = card.dataset.cat;
-    card.style.display = (cat === 'all' || c === cat) ? 'flex' : 'none';
-  });
-}
+// Read URL param to pre-filter on load
+window.addEventListener('load', () => {
+  const cat = new URLSearchParams(window.location.search).get('cat');
+  if (cat) {
+    const link = document.querySelector(`.cats-inner a[onclick*="'${cat}'"]`);
+    if (link) link.click();
+  }
+});
 </script>
 </body>
 </html>
